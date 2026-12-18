@@ -1,0 +1,15 @@
+{
+  "version": "0.6.4",
+  "rc": 1,
+  "branch": "rc/0.6.4-rc.1",
+  "baseMaster": "ee339e5d872625aa8b9ed8003bb30865e129a1f4",
+  "baseTag": null,
+  "tasks": [
+    1828
+  ],
+  "taskRepository": "ControleOnline/app-community",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/marketplace-community": "666934e01ddf2b0625af4ca93dec4bd245d2aaf2"
+  }
+}
