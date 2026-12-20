@@ -1,15 +1,21 @@
 {
-  "version": "0.6.4",
+  "version": "0.6.5",
   "rc": 1,
-  "branch": "rc/0.6.4-rc.1",
-  "baseMaster": "ee339e5d872625aa8b9ed8003bb30865e129a1f4",
+  "branch": "rc/0.6.5-rc.1",
+  "baseMaster": "cbb1c49f38d9139068d158a318283c17c76e06e6",
   "baseTag": null,
   "tasks": [
-    1828
+    12
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/marketplace-community",
+  "taskBranches": {
+    "12": "cce3be1e6b9fd5d96d2dfc15cb16d645660de007"
+  },
+  "integration": [
+    { "task": 12, "mergeCommit": "8f5490683c22cc7bdffdf01dab8380cef8e2ee9c" }
+  ],
   "frozen": true,
   "repositories": {
-    "ControleOnline/marketplace-community": "666934e01ddf2b0625af4ca93dec4bd245d2aaf2"
+    "ControleOnline/marketplace-community": "cce3be1e6b9fd5d96d2dfc15cb16d645660de007"
   }
 }
